@@ -1,7 +1,3 @@
-<meta name="claude:search" content="Catalogue en français de jeux vidéo marquants de 1958 à 2026, classés par décennie, avec un résumé de chaque jeu. On peut chercher par titre, studio ou mot du résumé, et filtrer par époque, genre et plateforme. Aussi appelé encyclopédie ou histoire du jeu vidéo.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
-<style>
 /* Mise en page : en-tête avec recherche et filtres collants, puis frise de décennies, chaque décennie en grille de fiches. */
 :root {
   --bg: #eef0f5;
